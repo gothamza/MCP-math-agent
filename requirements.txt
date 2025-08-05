@@ -1,0 +1,14 @@
+# Core packages
+langchain
+langchain-openai
+langchain-mcp-adapters
+mcp
+python-dotenv
+
+# LLM Provider packages
+langchain-groq
+langchain-anthropic
+langchain-google-genai
+
+# Additional dependencies
+fastmcp 
